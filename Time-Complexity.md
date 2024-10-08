@@ -1,5 +1,3 @@
-# Time Complexity
-
 Time complexity is a way to measure how the runtime of an algorithm increases as the size of the input increases. It helps us evaluate the efficiency of algorithms by determining how fast they grow relative to the input size.
 
 ## Big-O Notation
