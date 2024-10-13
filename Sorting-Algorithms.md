@@ -1,5 +1,3 @@
-# Sorting Algorithms in C++
-
 ## Common Sorting Algorithms
 
 - **Bubble Sort** (comparison-based, O(n²))
