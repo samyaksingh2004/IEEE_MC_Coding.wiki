@@ -111,3 +111,6 @@ _*With poor hash function or excessive collisions_
 - **HashMaps** trade ordering for speed via hashing
 - **Hashing algorithms** determine distribution and collision rates
 - C++ offers both unordered (hash-based) and ordered (tree-based) map implementations
+
+## Practice Problems
+- https://leetcode.com/problems/two-sum/description/
