@@ -114,3 +114,6 @@ _*With poor hash function or excessive collisions_
 
 ## Practice Problems
 - https://leetcode.com/problems/two-sum/description/
+- https://leetcode.com/problems/design-hashmap/description/
+- https://leetcode.com/problems/3sum/description/
+- https://leetcode.com/problems/contains-duplicate/description/
