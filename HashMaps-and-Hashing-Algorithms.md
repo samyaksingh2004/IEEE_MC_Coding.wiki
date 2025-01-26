@@ -1,5 +1,3 @@
-# HashMaps and Hashing Algorithms
-
 ## HashMaps (Hash Tables)
 
 ### Introduction
