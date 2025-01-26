@@ -58,6 +58,7 @@ Binary Search is an efficient algorithm for finding an item in a **sorted array*
 ---
 
 ## Further Reading
+- For practicing problems refer the strivers sheet
 - [Binary Search Algorithm (GeeksforGeeks)](https://www.geeksforgeeks.org/binary-search/)
 - [Binary Search Visualization (VisuAlgo)](https://visualgo.net/en/bst)
 - [LeetCode Binary Search Problems](https://leetcode.com/tag/binary-search/)
