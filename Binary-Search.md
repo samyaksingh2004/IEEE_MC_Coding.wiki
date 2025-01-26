@@ -1,5 +1,3 @@
-# Binary Search
-
 ## Introduction
 Binary Search is an efficient algorithm for finding an item in a **sorted array**. It works by repeatedly dividing the search interval in half, leveraging the sorted property of the array to eliminate half of the remaining elements at each step. This makes it significantly faster than linear search for large datasets.
 
