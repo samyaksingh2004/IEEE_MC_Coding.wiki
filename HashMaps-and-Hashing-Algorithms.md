@@ -52,13 +52,6 @@ _*With poor hash function or excessive collisions_
 4. **Avalanche Effect**: Small key changes → drastic hash changes
 5. **Efficiency**: Computationally inexpensive
 
-### Common Algorithms
-1. **MD5** (Message-Digest Algorithm): Cryptographic hash (128-bit)
-2. **SHA-1/256** (Secure Hash Algorithm): Cryptographic, larger digests
-3. **CRC32** (Cyclic Redundancy Check): Error-detection in networks
-4. **DJB2**: Non-cryptographic, simple implementation
-5. **MurmurHash**: Fast, uniform distribution
-
 ---
 
 ## HashMaps vs. Maps in C++
